@@ -46,7 +46,17 @@
 
 ![image](https://github.com/KOPO-DA5/Retro-game-console/assets/167735084/169b4264-9fbb-431b-9edb-aad7cceeeccc)
 
-# Prefix
+## Prefix, Subfix, Suffix
+
+### 공통적으로 많이 사용되는 영역 분류
+
+![image](https://github.com/KOPO-DA5/Retro-game-console/assets/167735084/3d163ab2-9744-4e0b-a8e4-a75999e3b1cb)
+
+### 분류별 prefix
+![image](https://github.com/KOPO-DA5/Retro-game-console/assets/167735084/99a52b27-e7b8-40ae-bd97-d37b4a68e035)
+![image](https://github.com/KOPO-DA5/Retro-game-console/assets/167735084/a709a75a-7948-4570-b7de-4a9614862706)
+
+
 
 ## Id
 
