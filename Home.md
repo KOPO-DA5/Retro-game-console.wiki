@@ -375,15 +375,15 @@ content: '';
 
 ## Prefix, Subfix, Suffix
 
-### 공통적으로 많이 사용되는 영역 분류
+***공통적으로 많이 사용되는 영역 분류***
 ![image](https://github.com/KOPO-DA5/Retro-game-console/assets/167735084/3d163ab2-9744-4e0b-a8e4-a75999e3b1cb)
 
-### 분류별 prefix 
+***분류별 prefix*** 
 ![image](https://github.com/KOPO-DA5/Retro-game-console/assets/167735084/99a52b27-e7b8-40ae-bd97-d37b4a68e035)
 ![image](https://github.com/KOPO-DA5/Retro-game-console/assets/167735084/a709a75a-7948-4570-b7de-4a9614862706)
 
-### 분류별 subfix
+***분류별 subfix***
 ![image](https://github.com/KOPO-DA5/Retro-game-console/assets/167735084/b7f5f2e0-3223-483f-ab93-929cff05d7da)
 
-### 분류별 suffix
+***분류별 suffix***
 ![image](https://github.com/KOPO-DA5/Retro-game-console/assets/167735084/58ff51cd-3244-4739-8623-03f29a8a5555)
